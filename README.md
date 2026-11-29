@@ -28,6 +28,7 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 | [0152-maximum-product-subarray](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0229-majority-element-ii](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0268-missing-number) |
@@ -60,6 +61,7 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0724-find-pivot-index) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -222,6 +224,7 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0074-search-a-2d-matrix) |
+| [0209-minimum-size-subarray-sum](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0287-find-the-duplicate-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -261,6 +264,7 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
