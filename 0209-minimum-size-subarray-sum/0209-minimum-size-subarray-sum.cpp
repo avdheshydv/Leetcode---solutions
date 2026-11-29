@@ -1,0 +1,23 @@
+class Solution {
+public:
+    int minSubArrayLen(int target, vector<int>& nums) {
+        int left=0;
+        int right=0;
+        int maximum=INT_MAX;
+        int sum=0;
+        for(int right=0; right<nums.size(); right++){
+            sum=sum+nums[right];
+            while(sum>=target){
+            maximum=min(maximum, right-left+1);
+            sum=sum-nums[left++];
+            
+            }
+        }
+        if(maximum==INT_MAX){
+            return 0;
+        }
+        else{
+            return maximum;
+        }
+    }
+};
