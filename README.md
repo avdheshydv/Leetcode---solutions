@@ -115,6 +115,7 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 | [1679-max-number-of-k-sum-pairs](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/avdheshydv/Leetcode---solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/avdheshydv/Leetcode---solutions/tree/master/2491-divide-players-into-teams-of-equal-skill) |
+| [3884-first-matching-character-from-both-ends](https://github.com/avdheshydv/Leetcode---solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -186,6 +187,7 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 | [1657-determine-if-two-strings-are-close](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/avdheshydv/Leetcode---solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/avdheshydv/Leetcode---solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Union-Find
 |  |
 | ------- |
