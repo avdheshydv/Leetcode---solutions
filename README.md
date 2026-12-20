@@ -47,6 +47,7 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1572-matrix-diagonal-sum](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -243,6 +244,7 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 | [1004-max-consecutive-ones-iii](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 ## Geometry
 |  |
 | ------- |
