@@ -81,6 +81,7 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0268-missing-number) |
@@ -235,6 +236,7 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0268-missing-number) |
@@ -316,4 +318,8 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 | ------- |
 | [0595-big-countries](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0595-big-countries) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
