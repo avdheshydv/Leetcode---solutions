@@ -139,6 +139,7 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 | [0338-counting-bits](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/avdheshydv/Leetcode---solutions/tree/master/0509-fibonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2262-total-appeal-of-a-string](https://github.com/avdheshydv/Leetcode---solutions/tree/master/2262-total-appeal-of-a-string) |
 ## Hash Table
 |  |
 | ------- |
@@ -153,6 +154,7 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 | [1657-determine-if-two-strings-are-close](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
+| [2262-total-appeal-of-a-string](https://github.com/avdheshydv/Leetcode---solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/avdheshydv/Leetcode---solutions/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/avdheshydv/Leetcode---solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3731-find-missing-elements](https://github.com/avdheshydv/Leetcode---solutions/tree/master/3731-find-missing-elements) |
@@ -193,6 +195,7 @@ problem-solving skills, algorithmic thinking, and coding efficiency.
 | [1657-determine-if-two-strings-are-close](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/avdheshydv/Leetcode---solutions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/avdheshydv/Leetcode---solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [2262-total-appeal-of-a-string](https://github.com/avdheshydv/Leetcode---solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/avdheshydv/Leetcode---solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Union-Find
 |  |
